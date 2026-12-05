@@ -1,21 +1,4 @@
-<p align="center">
-  <img src="./assets/logo.jpeg" alt="VITTI Capital" width="104" />
-</p>
-
-<h1 align="center">VITTI Capital</h1>
-
-<p align="center">
-  <b>We help people invest in the parts of the market most never get to see.</b><br>
-  <sub>Investment &amp; advisory firm · Sydney, Australia</sub>
-</p>
-
-<p align="center">
-  <a href="https://vitti.capital">Website</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/company/vitticapital">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://x.com/vitticapital">X</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/vitticapital">Instagram</a> &nbsp;·&nbsp;
-  <a href="mailto:info@vitti.capital">info@vitti.capital</a>
-</p>
+<h3 align="center">We help people invest in the parts of the market most never get to see.</h3>
 
 ---
 
@@ -40,9 +23,3 @@ We build in small steps, test as we go, and keep things simple.
 `Python` · `Next.js` · `Postgres` · `Redis` · `AWS`
 
 Most of our work lives in private repositories.
-
----
-
-<p align="center">
-  <sub>VITTI Capital · Sydney, Australia · <a href="mailto:info@vitti.capital">info@vitti.capital</a></sub>
-</p>
